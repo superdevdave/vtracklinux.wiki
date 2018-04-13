@@ -10,20 +10,20 @@ System Requirements:
 
 Installing Node
 ---------------
-cd /home/
-sudo apt-get update
-sudo apt install curl
-curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
-sudo apt-get install -y nodejs
-sudo apt-get install -y build-essential
+* cd /home/
+* sudo apt-get update
+* sudo apt install curl
+* curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
+* sudo apt-get install -y nodejs
+* sudo apt-get install -y build-essential
 
 
 Installing Node using NVM (Recommended)
 -------------------------
-sudo apt install curl
-curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.0/install.sh | bash
-nvm install node
-nvm use node
+* sudo apt install curl
+* curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.0/install.sh | bash
+* nvm install node
+* nvm use node
 
 Installing V-Track Client Agentls
 ------------------------------
@@ -35,12 +35,9 @@ Installing V-Track Client Agentls
 * run the command **which node** to verify location of nodejs
 * navigate to vtracklinux folder
 * run vi vtrack.service and modify path of node js on the ExecStart parameter
-
-sudo systemctl enable /etc/systemd/vtrack.service
-
-cd /home/<your username>/vtracklinux
-
-sudo chown -R <yourusername> machine.json
+* sudo systemctl enable /home/<yourusername>/vtracklinux/vtrack.service
+* cd /home/<your username>/vtracklinux
+* sudo chown -R <yourusername> machine.json
 
 Known Issues
 -----------------------------
