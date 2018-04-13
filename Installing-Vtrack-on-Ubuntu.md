@@ -1,11 +1,11 @@
 System Requirements:
 --------------------
 
-NodeJs v8 or higher
-npm
-nvm
-curl
-git
+* NodeJs v8 or higher
+* npm
+* nvm
+* curl
+* git
 
 
 Installing Node
@@ -27,18 +27,18 @@ nvm use node
 
 Installing V-Track Client Agentls
 ------------------------------
-cd /home/
-sudo apt-get install git
-sudo git clone https://github.com/superdevdave/vtracklinux/
-run the command which node to verify location of nodejs
-navigate to vtracklinux folder
-run vi vtrack.service and modify path of node js on the ExecStart parameter
+* Assuming we are instlling vtrack in the location /home/<your userhomefolder>
 
-cp /home/davidm/vtacklinux/vtrack.service /etc/systemd/
+* cd /home/<user homefolder>/
+* sudo apt-get install git
+* sudo git clone https://github.com/superdevdave/vtracklinux/
+* run the command **which node** to verify location of nodejs
+* navigate to vtracklinux folder
+* run vi vtrack.service and modify path of node js on the ExecStart parameter
 
 sudo systemctl enable /etc/systemd/vtrack.service
 
-cd /home/davdm/vtracklinux
+cd /home/<your username>/vtracklinux
 
 sudo chown -R <yourusername> machine.json
 
