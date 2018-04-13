@@ -29,15 +29,15 @@ Installing V-Track Client Agentls
 ------------------------------
 * Assuming we are instlling vtrack in the location /home/<your userhomefolder>
 
-* cd /home/<your-user-homefolder>/
+* cd /home/your-user-homefolder/
 * sudo apt-get install git
 * sudo git clone https://github.com/superdevdave/vtracklinux/
 * run the command **which node** to verify location of nodejs
 * navigate to vtracklinux folder
 * run vi vtrack.service and modify path of node js on the ExecStart parameter
-* sudo systemctl enable /home/<yourusername>/vtracklinux/vtrack.service
-* cd /home/<your username>/vtracklinux
-* sudo chown -R <yourusername> machine.json
+* sudo systemctl enable /home/yourusername/vtracklinux/vtrack.service
+* cd /home/your username/vtracklinux
+* sudo chown -R yourusername machine.json
 
 Known Issues
 -----------------------------
