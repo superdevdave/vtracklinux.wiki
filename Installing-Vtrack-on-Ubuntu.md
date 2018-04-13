@@ -29,7 +29,7 @@ Installing V-Track Client Agentls
 ------------------------------
 * Assuming we are instlling vtrack in the location /home/<your userhomefolder>
 
-* cd /home/<user homefolder>/
+* cd /home/<your-user-homefolder>/
 * sudo apt-get install git
 * sudo git clone https://github.com/superdevdave/vtracklinux/
 * run the command **which node** to verify location of nodejs
